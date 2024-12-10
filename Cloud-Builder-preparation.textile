@@ -1,5 +1,3 @@
-**** Cloud Builder preparation **** 
-
 echo "bringup.mgmt.cluster.minimum.size=1" >> /etc/vmware/vcf/bringup/application.properties
 systemctl restart vcf-bringup.service
 umount /mnt/iso
